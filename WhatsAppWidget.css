@@ -1,0 +1,27 @@
+﻿/* Floating WhatsApp chat panel shared by the VisualNexus pages */
+.vn-chat-panel{position:fixed;z-index:40;right:30px;bottom:136px;width:min(400px,calc(100vw - 30px));max-height:min(758px,calc(100vh - 165px));display:none;flex-direction:column;overflow:hidden;background:#fff;border-radius:30px;box-shadow:0 22px 60px #11182735;color:#344054;font-family:Inter,Arial,sans-serif}
+.vn-chat-panel.vn-chat-open{display:flex;animation:vn-chat-appear .2s ease-out}
+@keyframes vn-chat-appear{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.vn-chat-header{min-height:90px;padding:17px 22px;background:#00b94f;color:#fff;display:flex;align-items:center;gap:14px}
+.vn-chat-brand-icon{width:50px;height:50px;flex:none;border-radius:50%;background:#ffffff2b;display:grid;place-items:center}
+.vn-chat-brand-icon svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vn-chat-brand-copy{min-width:0;flex:1}.vn-chat-brand-copy strong{display:block;font-size:17px;line-height:1.3}.vn-chat-brand-copy span{display:block;font-size:14px;margin-top:2px;white-space:nowrap}
+.vn-chat-online{display:inline-block;width:9px;height:9px;border-radius:50%;background:#61eca0;margin-right:5px}
+.vn-chat-close{width:32px;height:32px;flex:none;border:0;background:transparent;color:#fff;font-size:29px;font-weight:300;line-height:1;cursor:pointer}
+.vn-chat-body{padding:24px 25px 20px;overflow-y:auto}
+.vn-chat-greeting{padding:18px 20px;border-radius:20px;background:#effbf3;box-shadow:0 2px 5px #14251b1a;font-size:17px;line-height:1.65}
+.vn-chat-greeting p{margin:0}.vn-chat-greeting small{display:block;margin-top:3px;font-size:15px;color:#758195}
+.vn-chat-label{margin:15px 0 10px;color:#98a2b3;font-size:14px;font-weight:700;letter-spacing:.3px}
+.vn-chat-services{display:grid;gap:8px}
+.vn-chat-service{min-height:52px;width:100%;padding:0 20px;text-align:left;border:1px solid #dfe3e9;border-radius:17px;background:#f8f9fb;color:#344054;font-size:17px;font-weight:500;cursor:pointer;transition:border-color .16s,background .16s,color .16s}
+.vn-chat-service:hover,.vn-chat-service.vn-chat-selected{border-color:#9be8b8;background:#f2fbf5;color:#263b30}
+.vn-chat-start{min-height:60px;width:100%;margin-top:20px;border-radius:19px;background:#00c95b;color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;font-size:17px;font-weight:700;box-shadow:0 9px 16px #00b94f35;transition:background .16s,transform .16s}
+.vn-chat-start:hover{background:#00b14f;transform:translateY(-1px)}
+.vn-chat-start svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vn-chat-note{text-align:center;color:#98a2b3;font-size:14px;margin:11px 0 3px}
+.vn-chat-trigger{cursor:pointer;font-family:inherit}
+.vn-chat-trigger.vn-chat-trigger-open::before{display:none}
+.vn-chat-trigger.vn-chat-trigger-open{font-size:0}
+.vn-chat-trigger.vn-chat-trigger-open::after{content:"×";font-size:37px;font-weight:300;line-height:1;color:#fff}
+@media(max-width:520px){.vn-chat-panel{right:12px;bottom:92px;width:calc(100vw - 24px);max-height:calc(100vh - 112px);border-radius:25px}.vn-chat-header{min-height:78px;padding:14px 18px}.vn-chat-body{padding:18px}.vn-chat-service{min-height:48px;font-size:16px}.vn-chat-greeting{padding:15px 16px;font-size:16px}}
+.vn-chat-trigger.vn-chat-trigger-open svg{display:none}

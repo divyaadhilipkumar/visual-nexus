@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211d50">
+  <title>VisualNexus — Websites, Apps & Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Homepage.css">
+  <link rel="stylesheet" href="CardReveal.css">
+</head>
+<body>
+  <!-- NAVBAR: Logo, main links, and Resources dropdown -->
+  <header class="vn-header" id="top">
+    <nav class="vn-nav" aria-label="Main navigation">
+      <a class="vn-brand" href="#top" aria-label="VisualNexus home"><span class="vn-brand-mark">VN</span><span>VisualNexus</span></a>
+      <button class="vn-menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="vn-nav-links">
+        <a class="vn-nav-link vn-active" href="#top">Home</a>
+        <a class="vn-nav-link" href="Aboutpage.html">About</a>
+        <a class="vn-nav-link" href="Servicepage.html">Service</a>
+        <div class="vn-dropdown"><button class="vn-dropdown-button" aria-expanded="false">Resources <span class="vn-chevron"></span></button>
+          <div class="vn-dropdown-menu"><a href="Portfoliopage.html">Portfolio</a><a href="Blogpage.html">Blogs</a><a href="FAQpage.html">FAQ</a></div>
+        </div>
+        <a class="vn-nav-link" href="Contactpage.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+ 
+  <main>
+    <!-- HOME HERO: Trust avatars, headline, intro, and action buttons -->
+    <section class="vn-hero" aria-labelledby="vn-hero-title">
+      <div class="vn-hero-content">
+        <div class="vn-trust"><div class="vn-avatars" aria-hidden="true"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces" alt=""><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=faces" alt=""><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80&h=80&fit=crop&crop=faces" alt=""><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&h=80&fit=crop&crop=faces" alt=""><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=80&h=80&fit=crop&crop=faces" alt=""><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=80&h=80&fit=crop&crop=faces" alt=""></div><span>Trusted by 50+ happy clients across India</span></div>
+        <h1 id="vn-hero-title">Websites, Apps &amp; Design<br><em>That Power Your Growth.</em></h1>
+        <p>At Visual Nexus, we craft tailored, high-performance websites and apps designed to help your business succeed and grow — from startups to enterprises.</p>
+        <div class="vn-hero-actions"><a class="vn-button vn-button-yellow" href="#services">Explore Our Services <span>→</span></a><a class="vn-button vn-button-outline" href="Contactpage.html">Get a Free Quote</a></div>
+      </div>
+      <!-- HOME HERO SERVICE CARDS: Website, app, and UI/UX previews -->
+      <div class="vn-feature-cards" id="portfolio">
+        <article class="vn-feature-card"><img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=900&h=500&fit=crop" alt="Website interface on a laptop"><h3>Website Development</h3><p>Lightning-fast, mobile-first websites that convert visitors into customers.</p><a href="#contact">Get Started <b>›</b></a></article>
+        <article class="vn-feature-card"><img src="assets/home-app-development.png" alt="Mobile app development"><h3>App Development</h3><p>High-performance Android, iOS &amp; cross-platform apps built to scale.</p><a href="#contact">Get Started <b>›</b></a></article>
+        <article class="vn-feature-card"><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=900&h=500&fit=crop" alt="Creative interface design"><h3>UI/UX Design</h3><p>Intuitive, user-focused interfaces that keep audiences engaged.</p><a href="#contact">Get Started <b>›</b></a></article>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE: Company introduction, stats, and team link -->
+    <section class="vn-about vn-section" id="about">
+      <div class="vn-section-heading"><span class="vn-eyebrow">Who we are</span><h2>Building Digital Products<br>That Drive Real Results</h2></div>
+      <div class="vn-about-grid">
+        <div class="vn-about-art"><img src="https://images .unsplash.com/photo-1521737711867-e3b97375f902?w=1000&h=800&fit=crop" alt="VisualNexus team collaborating"><span class="vn-rating">★ &nbsp;Top Rated Agency</span><span class="vn-since">Trusted Since<strong>2025</strong></span></div>
+        <div class="vn-about-copy"><p>At Visual Nexus, we specialize in delivering bespoke software solutions that empower businesses to thrive in the digital age. Our team combines innovation with deep technical expertise to build products that are efficient, scalable, and future-ready.</p><strong>From startups to enterprises — we are your dedicated partners in growth.</strong>
+          <div class="vn-stats"><div><b data-count="50" data-suffix="+">50+</b><span>Happy Clients</span></div><div><b data-count="80" data-suffix="+">80+</b><span>Projects Delivered</span></div><div><b data-count="3" data-suffix="+">3+</b><span>Years Experience</span></div><div><b>24/7</b><span>Support</span></div></div><a class="vn-button vn-button-purple" href="#contact">Meet Our Team <span>›</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT WE DO: Ten service cards -->
+    <section class="vn-services vn-section" id="services"><div class="vn-section-heading"><span class="vn-eyebrow">What we do</span><h2>Our Services</h2><p>End-to-end digital solutions to help your business launch, grow, and scale.</p></div>
+      <div class="vn-service-grid">
+        <article class="vn-service-card vn-color-coral"><span class="vn-service-icon">▧</span><span class="vn-service-number">01</span><h3>UI/UX Design</h3><p>Beautiful, intuitive interfaces crafted around user behavior to maximize engagement and conversions.</p></article>
+        <article class="vn-service-card vn-highlight-green"><span class="vn-service-icon">♙</span><span class="vn-service-number">02</span><h3>App Development</h3><p>Custom Android, iOS &amp; cross-platform apps engineered for top performance and easy scalability.</p></article>
+        <article class="vn-service-card vn-color-blue"><span class="vn-service-icon">▣</span><span class="vn-service-number">03</span><h3>Desktop Applications</h3><p>Robust, cross-platform desktop software that simplifies complex workflows and boosts productivity.</p></article>
+        <article class="vn-service-card vn-color-purple"><span class="vn-service-icon">▤</span><span class="vn-service-number">04</span><h3>Website Development</h3><p>Responsive, SEO-optimized websites that load fast on every device and turn visitors into customers.</p></article>
+        <article class="vn-service-card vn-color-orange"><span class="vn-service-icon">🛒</span><span class="vn-service-number">05</span><h3>E-Commerce Platforms</h3><p>Secure, feature-rich online stores with smooth payment integration and effortless inventory control.</p></article>
+        <article class="vn-service-card vn-color-teal"><span class="vn-service-icon">✎</span><span class="vn-service-number">06</span><h3>Logo &amp; Poster Design</h3><p>Professional logos and marketing visuals that capture attention and communicate your brand identity.</p></article>
+        <article class="vn-service-card vn-color-gold"><span class="vn-service-icon">◷</span><span class="vn-service-number">07</span><h3>Data Analytics</h3><p>Turn raw data into strategic decisions with advanced analytics dashboards and actionable insights.</p></article>
+        <article class="vn-service-card vn-highlight-pink"><span class="vn-service-icon">▷</span><span class="vn-service-number">08</span><h3>Video Editing</h3><p>Polished, high-impact brand videos that tell your story and captivate your target audience.</p></article>
+        <article class="vn-service-card vn-color-indigo"><span class="vn-service-icon">⌕</span><span class="vn-service-number">09</span><h3>Google Analytics Setup</h3><p>Track performance, understand user behavior, and optimize your digital strategy with expert GA setup.</p></article>
+        <article class="vn-service-card vn-color-lime"><span class="vn-service-icon">⚙</span><span class="vn-service-number">10</span><h3>Maintenance &amp; Support</h3><p>Worry-free post-launch care with regular updates, security patches, and 24/7 monitoring.</p></article>
+      </div>
+    </section>
+
+    <!-- CLIENT STORIES: Two-card testimonial carousel with arrow controls -->
+    <section class="vn-testimonials vn-section" id="testimonials"><div class="vn-section-heading"><span class="vn-eyebrow vn-eyebrow-dark">Client stories</span><h2>What Our Clients Say</h2><p>Hear from the businesses we've helped grow with our digital solutions.</p></div>
+      <div class="vn-testimonial-viewport"><div class="vn-testimonial-track">
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“VisualNexus built an app that perfectly blends beauty and performance. It's intuitive, fast, and has genuinely elevated our user experience.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">A</span><div><b>Alexander</b><small>Managing Director · ToniStocks</small></div></div></article>
+        <article class="vn-testimonial-card vn-testimonial-secondary"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“The team made our ideas real with a thoughtful design and smooth launch. We couldn't be happier with the results.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">M</span><div><b>Meera</b><small>Founder · Studio M</small></div></div></article>
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“Our new website is fast, polished, and easy for our customers to use. The whole process felt clear from start to finish.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">R</span><div><b>Rohan</b><small>Director · Northstar Retail</small></div></div></article>
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“They understood our goals quickly and delivered a mobile app that made our everyday work much simpler.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">P</span><div><b>Priya</b><small>Founder · Bloomwell</small></div></div></article>
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“The design feels like our brand, and our customers noticed the difference straight away. We love the result.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">K</span><div><b>Kabir</b><small>Marketing Lead · Fieldnote</small></div></div></article>
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“Communication was thoughtful and consistent. We always knew what was happening and what came next.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">S</span><div><b>Sana</b><small>Co-founder · Kindred Health</small></div></div></article>
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“Our online store is easier to manage and gives shoppers a much smoother checkout experience.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">D</span><div><b>Dev</b><small>Owner · Cedar &amp; Coast</small></div></div></article>
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“From the first conversation to launch, the team made a complicated project feel straightforward.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">N</span><div><b>Nisha</b><small>Operations Lead · Orbit Learning</small></div></div></article>
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“The refreshed interface is clean, intuitive, and much easier for our team to maintain.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">V</span><div><b>Vikram</b><small>Product Manager · Bluepeak</small></div></div></article>
+        <article class="vn-testimonial-card"><span class="vn-quote-mark">“</span><div class="vn-stars">★ ★ ★ ★ ★</div><blockquote>“We got a thoughtful solution that fits our budget and gives us room to grow. I would happily recommend them.”</blockquote><div class="vn-reviewer"><span class="vn-reviewer-avatar">T</span><div><b>Tara</b><small>Founder · Paperplane Studio</small></div></div></article>
+      </div></div>
+      <div class="vn-testimonial-controls" aria-label="Client story controls">
+        <button class="vn-testimonial-arrow vn-testimonial-previous" type="button" aria-label="Previous client story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg></button>
+        <button class="vn-testimonial-arrow vn-testimonial-next" type="button" aria-label="Next client story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg></button>
+      </div>
+    </section>
+
+    <!-- LATEST BLOG POSTS: Featured articles and link to all posts -->
+    <section class="vn-blog vn-section" id="blog"><div class="vn-section-heading"><span class="vn-eyebrow">Insights</span><h2>Latest from Our Blog</h2><p>Actionable ideas on design, development, and digital growth.</p></div>
+      <div class="vn-blog-grid"><article class="vn-blog-card"><div class="vn-blog-image"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1100&h=500&fit=crop" alt="Web developer workspace"><span>Web Development</span></div><div class="vn-blog-body"><small>Sep 2025 &nbsp;·&nbsp; 6 min read</small><h3>Building a Future-Ready Website for Your Business</h3><p>Modern web development demands speed, adaptability, and scalability. Learn how responsive design, SEO, and performance techniques shape the next generation of digital experiences.</p><a href="#contact">Read Article <b>›</b></a></div></article>
+      <article class="vn-blog-card"><div class="vn-blog-image"><img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=1100&h=500&fit=crop" alt="Mobile interface design on screen"><span>UI/UX Design</span></div><div class="vn-blog-body"><small>Oct 2025 &nbsp;·&nbsp; 7 min read</small><h3>The Power of UI/UX: Designing Experiences That Convert</h3><p>User experience is not just about looks — it's about understanding human behavior. Discover how strong UI/UX design turns casual visitors into loyal, paying customers.</p><a href="#contact">Read Article <b>›</b></a></div></article></div><a class="vn-button vn-blog-all" href="Blogpage.html">View All Posts <span>›</span></a>
+    </section>
+
+    <!-- CONTACT CTA: Quote and phone actions -->
+    <section class="vn-cta-wrap" id="contact"><div class="vn-cta"><span class="vn-eyebrow vn-eyebrow-cta">Ready to start?</span><h2>Let's Build Something<br>Great Together</h2><p>Share your requirements, get a transparent quote, and let our team turn your vision into a powerful digital product.</p><div class="vn-benefits"><span>✓ Transparent Pricing</span><span>✓ Clear Communication</span><span>✓ Dedicated Support</span><span>✓ On-Time Delivery</span></div><div class="vn-hero-actions"><a class="vn-button vn-button-yellow" href="mailto:visualnexus6@gmail.com">Get a Free Quote <span>→</span></a><a class="vn-button vn-button-outline" href="tel:+917598709089">♧ &nbsp;+91 75987 09089</a></div></div></section>
+  </main>
+
+  <!-- FOOTER: Quick links, contact details, newsletter, and legal links -->
+  <footer class="vn-footer" id="faq"><div class="vn-footer-grid"><div class="vn-footer-brand"><a href="#top" class="vn-footer-logo">VN</a><p>We build high-performance websites, apps, and digital experiences that help businesses grow.</p><div class="vn-socials"><a href="#contact" aria-label="Instagram">◎</a><a href="#contact" aria-label="LinkedIn">in</a></div></div><div><h3>Quick Links</h3><a href="#top">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="Portfoliopage.html">Portfolio</a><a href="Blogpage.html">Blog</a><a href="Contactpage.html">Contact</a></div><div><h3>Contact Us</h3><a href="tel:+917598709089">♧ &nbsp; +91 75987 09089</a><a href="mailto:visualnexus6@gmail.com">✉ &nbsp; visualnexus6@gmail.com</a><span>♧ &nbsp; India</span></div><div class="vn-newsletter"><h3>Stay Updated</h3><p>Get the latest insights on web &amp; app development.</p><form class="vn-newsletter-form"><label class="vn-sr-only" for="vn-email">Your email address</label><input id="vn-email" type="email" placeholder="your@email.com" required><button type="submit">Subscribe</button><small class="vn-form-message" aria-live="polite"></small></form></div></div><div class="vn-footer-bottom"><span>© 2026 VisualNexus Private Limited. All rights reserved.</span><div><a href="#faq">Privacy Policy</a><a href="#faq">Terms of Service</a></div></div></footer>
+  <!-- FLOATING WHATSAPP BUTTON: Direct chat shortcut -->
+  <a class="vn-whatsapp" href="https://wa.me/917598709089" target="_blank" rel="noopener noreferrer" aria-label="Chat with VisualNexus on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.1-.198.05-.371-.025-.52-.074-.149-.669-1.612-.917-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01s-.52.074-.792.372-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.695.626.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.999-3.648-.235-.374a9.86 9.86 0 01-1.511-5.26c.002-5.45 4.436-9.884 9.89-9.884 2.64 0 5.122 1.03 6.987 2.898a9.825 9.825 0 012.893 6.996c-.002 5.45-4.436 9.884-9.886 9.884m8.407-18.291A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.893c0 2.096.547 4.142 1.588 5.946L.057 24l6.304-1.654a11.882 11.882 0 005.684 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.485-8.407"/></svg></a>
+  <script src="Homepage.js"></script>
+  <script src="CardReveal.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

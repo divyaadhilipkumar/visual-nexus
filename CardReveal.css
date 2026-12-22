@@ -1,0 +1,4 @@
+﻿/* Scroll reveal shared by card groups across all site pages. */
+.scroll-reveal-card{opacity:0;transform:translateY(32px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.25,1);transition-delay:var(--reveal-delay,0ms)}
+.scroll-reveal-card.is-revealed{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.scroll-reveal-card{opacity:1;transform:none;transition:none}}
